@@ -61,7 +61,7 @@ We ran the model using 10 epochs and got the accuracy as 99%
 To create a DL model with text preprocessing. 
 
 # Contribution:
-Mohit Sriram Tirumala: Dataset identification, Preprossesing of Data,Creation of KNN model
+Mohit Sriram Tirumala: Dataset identification, Preproccesing of Data,Creation of KNN model
 Bharani Yellanki: Creation of SVM model, Sequential model
 
 
