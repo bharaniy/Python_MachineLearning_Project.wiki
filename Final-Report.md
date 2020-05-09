@@ -50,7 +50,7 @@ We have used TfIdf Vectorization method for word encoding. K Neighbors Classifie
 
 3.Sequential
 
-
+## SMOTE
 
 ### Printing the first few rows of the dataset:
 ![](https://github.com/bharaniy/Python_MachineLearning_Project/blob/master/Documentation/head.PNG)
