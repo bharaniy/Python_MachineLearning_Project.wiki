@@ -32,8 +32,11 @@ The dataset consists of fake_job_postings.csv file which has 18 columns out of w
 * fraudulent: target column - Classification attribute.
 
 ## Approach: 
-To objective is to use Natural Language Processing techniques and to create a model that gives us the most accuracy. The first step is data preprocessing, where null values are filled with mean values and the empty strings if it is a text column. We combine all the columns into one singe column called 'text' and perform lemmatizaion on it. After applying lemmatization, the data is split for test and train.
-We have used TfIdf Vectorization method for word encoding. K Neighbors Classifiers have been used to create the model and predict. The accuracy achieved is 95%.
+The objective is to use Natural Language Processing techniques and to create a model that gives us the most accuracy. The first step is data preprocessing using the NLTK package in Python. The null values are filled with mean values and the empty strings if it is a text column. We combine all the columns into one singe column called 'text' and perform lemmatizaion on it. After applying lemmatization, the data is split for test and train.
+We have used TfIdf Vectorization method for word encoding. K Neighbors Classifiers have been used to create the model and predict. The accuracy achieved is 95%. Using a Deep learning model, we have got 99% accuracy.
+
+## Text Preprocessing:
+* The first preprocessing step we have done is to fill the null values in the dataset to empty string values. 
 
 ### Printing the first few rows of the dataset:
 ![](https://github.com/bharaniy/Python_MachineLearning_Project/blob/master/Documentation/head.PNG)
