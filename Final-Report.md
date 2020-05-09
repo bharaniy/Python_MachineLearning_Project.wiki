@@ -43,6 +43,14 @@ We have used TfIdf Vectorization method for word encoding. K Neighbors Classifie
 * converting to lower
 * vectorization
 
+## Models:
+1. KNN
+
+2. SVM
+
+3.Sequential
+
+
 
 ### Printing the first few rows of the dataset:
 ![](https://github.com/bharaniy/Python_MachineLearning_Project/blob/master/Documentation/head.PNG)
