@@ -37,6 +37,12 @@ We have used TfIdf Vectorization method for word encoding. K Neighbors Classifie
 
 ## Text Preprocessing:
 * The first preprocessing step we have done is to fill the null values in the dataset to empty string values. 
+* lemmitization
+* part of speech tagging
+* remving puntuation stop words
+* converting to lower
+* vectorization
+
 
 ### Printing the first few rows of the dataset:
 ![](https://github.com/bharaniy/Python_MachineLearning_Project/blob/master/Documentation/head.PNG)
